@@ -1,0 +1,12 @@
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+keystore.properties
+local.properties
+app/assets/mushaf/*.webp
+app/assets/photos/abbad.jpg
+app/assets/photos/ayyub.jpg
+app/assets/photos/jaber.jpg
+.DS_Store
