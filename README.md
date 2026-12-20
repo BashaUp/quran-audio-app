@@ -4,7 +4,7 @@
 
 هذا العمل صدقة عن أمواتنا وأموات المسلمين، ادعوا لهم بالرحمة والمغفرة.
 
-![قائمة القراء](screenshots/reciters.png)
+<img src="screenshots/reciters.jpg" alt="قائمة القراء" width="240">
 
 ## المزايا
 
@@ -18,8 +18,7 @@
 - **تواصل معنا**: نموذج اقتراحات وبلاغات داخل التطبيق، لا يحتاج تسجيل الدخول في Google لإرسال رسالتك.
 - بدون إعلانات وبدون تتبع وبدون حسابات.
 
-![المصحف](screenshots/mushaf.png)
-![الأذكار والمشغل](screenshots/adhkar-player.png)
+<img src="screenshots/mushaf.jpg" alt="المصحف" width="240"> <img src="screenshots/adhkar-player.jpg" alt="الأذكار والمشغل" width="240">
 
 ## البناء
 
