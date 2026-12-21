@@ -35,3 +35,19 @@
 A free Android app for listening to the Holy Quran, featuring recitations by renowned reciters and imams of the Haram, morning and evening adhkar, the full Madinah mushaf for offline reading, prayer times with adhan alerts, favorites, and the ability to resume playback from where you left off. This work is a charity on behalf of our deceased loved ones and all deceased Muslims; please pray that they be granted mercy and forgiveness.
 
 ( لعلك تقرأ هذا واانا ميت , فأذكرني بدعوة )
+
+
+## الإصدار الثاني 2.0
+
+الجديد مقارنة بالإصدار الأول:
+
+- إصلاحات التشغيل والاستئناف بعد الإيقاف والتحميل.
+- تخزين مؤقت دقيقتين مع عدّاد فوق شريط التقدم، وكلمة «محملة» للسور المنزلة.
+- قسم تحميلات يعرض المشايخ المنزلة سورهم مع أحجام السور، وتنزيل سور محددة أو جزء.
+- أيقونات ذهبية علوية.
+- زر تكرار بالرمز بثلاث حالات.
+- دقة منبه الأذان بدون إذنات جديدة.
+- زر تثبيت المدينة في قسم الصلاة.
+- ترتيب أزرار المشغّل.
+
+<img src="screenshots/reciter-downloads.jpg" alt="تحميلات المشايخ" width="240"> <img src="screenshots/player-buffer.jpg" alt="المشغّل والتخزين المؤقت" width="240">
